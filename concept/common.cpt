@@ -1,0 +1,25 @@
+# hệ thống trả về response thành công
+* kiểm tra status bằng "200"
+* kiểm tra header "content-type" chứa "application/json"
+
+# hệ thống tạo booking thành công
+* kiểm tra status bằng "201"
+* kiểm tra header "content-type" chứa "application/json"
+
+# hệ thống từ chối request do dữ liệu không hợp lệ
+* kiểm tra status bằng "400"
+
+# hệ thống từ chối request do thiếu token hoặc token không hợp lệ
+* kiểm tra status bằng "403"
+
+# hệ thống thông báo không tìm thấy dữ liệu
+* kiểm tra status bằng "404"
+
+# hệ thống từ chối request do sai HTTP method
+* kiểm tra status bằng "405"
+
+# hệ thống từ chối tạo booking do trùng lịch
+* kiểm tra status bằng "409"
+
+# hệ thống từ chối request do sai Content-Type
+* kiểm tra status bằng "415"

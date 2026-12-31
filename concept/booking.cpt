@@ -1,0 +1,84 @@
+# phòng <roomId> đã có booking từ <checkin> đến <checkout>
+* xóa booking do test tạo ở phòng <roomId>
+* yêu cầu tạo booking phòng <roomId> từ <checkin> đến <checkout> cho khách "Linh" "Autotest"
+* hệ thống tạo booking thành công
+* ghi nhớ lịch đặt của phòng <roomId> từ <checkin> đến <checkout>
+
+# phòng <roomId> đã có booking từ <checkin> đến <checkout>, lưu bookingId vào <variable>
+* phòng <roomId> đã có booking từ <checkin> đến <checkout>
+* lưu giá trị body "$.bookingid" vào <variable>
+
+# điền thông tin booking phòng <roomId> từ <checkin> đến <checkout> cho khách <firstname> <lastname>
+* khởi tạo request
+* với json body từ file "data/booking.json", thay các giá trị sau
+  |path                   |type  |value      |
+  |-----------------------|------|-----------|
+  |$.roomid               |number|<roomId>   |
+  |$.firstname            |string|<firstname>|
+  |$.lastname             |string|<lastname> |
+  |$.bookingdates.checkin |string|<checkin>  |
+  |$.bookingdates.checkout|string|<checkout> |
+
+# yêu cầu tạo booking phòng <roomId> từ <checkin> đến <checkout> cho khách <firstname> <lastname>
+* điền thông tin booking phòng <roomId> từ <checkin> đến <checkout> cho khách <firstname> <lastname>
+* gửi request "POST" đến "${:baseUrl}/api/booking"
+
+# yêu cầu tạo booking phòng <roomId> từ <checkin> đến <checkout> bằng sai HTTP method
+* điền thông tin booking phòng <roomId> từ <checkin> đến <checkout> cho khách "Linh" "Autotest"
+* gửi request "PUT" đến "${:baseUrl}/api/booking"
+
+# yêu cầu tạo booking phòng <roomId> từ <checkin> đến <checkout> với Content-Type sai
+* điền thông tin booking phòng <roomId> từ <checkin> đến <checkout> cho khách "Linh" "Autotest"
+* với header "Content-Type" bằng "text/plain"
+* gửi request "POST" đến "${:baseUrl}/api/booking"
+
+# yêu cầu tra cứu booking có mã <bookingId> bằng token <token>
+* khởi tạo request
+* với token <token>
+* gửi request "GET" đến "${:baseUrl}/api/booking/{id}" với path params
+  |name|value      |
+  |----|-----------|
+  |id  |<bookingId>|
+
+# yêu cầu tra cứu booking có mã <bookingId> nhưng không gửi token
+* khởi tạo request
+* gửi request "GET" đến "${:baseUrl}/api/booking/{id}" với path params
+  |name|value      |
+  |----|-----------|
+  |id  |<bookingId>|
+
+# yêu cầu tra cứu booking có mã <bookingId> method POST
+* khởi tạo request
+* gửi request "POST" đến "${:baseUrl}/api/booking/{id}" với path params
+  |name|value      |
+  |----|-----------|
+  |id  |<bookingId>|
+
+# yêu cầu tra cứu danh sách booking của phòng có mã <roomId> bằng token <token>
+* khởi tạo request
+* với token <token>
+* với query params
+  |name  |value   |
+  |------|--------|
+  |roomid|<roomId>|
+* gửi request "GET" đến "${:baseUrl}/api/booking"
+
+# yêu cầu tra cứu danh sách booking của phòng có mã <roomId> nhưng không gửi token
+* khởi tạo request
+* với query params
+  |name  |value   |
+  |------|--------|
+  |roomid|<roomId>|
+* gửi request "GET" đến "${:baseUrl}/api/booking"
+
+# Admin đã đăng nhập và có quyền tra cứu booking
+* đăng nhập tài khoản admin, lưu token vào ":SC_token"
+
+# Booking cần tra cứu đã tồn tại trên hệ thống
+* phòng "1" đã có booking từ "2031-03-10" đến "2031-03-15", lưu bookingId vào ":SC_bookingId"
+
+
+# yêu cầu tra cứu danh sách booking của tất cả phòng bằng token <token>
+* khởi tạo request
+* với token <token>
+* gửi request "GET" đến "${:baseUrl}/api/booking"

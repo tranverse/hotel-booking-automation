@@ -1,0 +1,29 @@
+# yêu cầu tra cứu lịch đặt của phòng có mã <roomId>
+* khởi tạo request
+* với query params
+  |name  |value   |
+  |------|--------|
+  |roomid|<roomId>|
+* gửi request "GET" đến "${:baseUrl}/api/booking/summary"
+
+# yêu cầu tra cứu lịch đặt nhưng không gửi mã phòng
+* khởi tạo request
+* gửi request "GET" đến "${:baseUrl}/api/booking/summary"
+
+# yêu cầu tra cứu lịch đặt của phòng có mã <roomId> method POST
+* khởi tạo request
+* với query params
+  |name  |value   |
+  |------|--------|
+  |roomid|<roomId>|
+* gửi request "POST" đến "${:baseUrl}/api/booking/summary"
+
+# lịch đặt của phòng <roomId> có đúng một booking từ <checkin> đến <checkout>
+* yêu cầu tra cứu lịch đặt của phòng có mã <roomId>
+* hệ thống trả về response thành công
+* lưu giá trị <checkin> vào ":SC_checkin"
+* lưu giá trị <checkout> vào ":SC_checkout"
+* kiểm tra body response thỏa các điều kiện trong bảng
+  |path                                                                                                      |type |expression |
+  |----------------------------------------------------------------------------------------------------------|-----|-----------|
+  |$.bookings[?(@.bookingDates.checkin == '${:SC_checkin}' && @.bookingDates.checkout == '${:SC_checkout}')]|array|length == 1|

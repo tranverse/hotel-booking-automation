@@ -1,0 +1,13 @@
+# yêu cầu tra cứu thông tin phòng có mã <roomId>
+* khởi tạo request
+* gửi request "GET" đến "${:baseUrl}/api/room/{id}" với path params
+  |name|value   |
+  |----|--------|
+  |id  |<roomId>|
+
+# yêu cầu tra cứu thông tin phòng có mã <roomId> bằng sai HTTP method
+* khởi tạo request
+* gửi request "POST" đến "${:baseUrl}/api/room/{id}" với path params
+  |name|value   |
+  |----|--------|
+  |id  |<roomId>|

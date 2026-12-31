@@ -1,0 +1,17 @@
+# yêu cầu tìm phòng đã bị đặt từ <checkin> đến <checkout>
+* khởi tạo request
+* với query params
+  |name    |value     |
+  |--------|----------|
+  |checkin |<checkin> |
+  |checkout|<checkout>|
+* gửi request "GET" đến "${:baseUrl}/api/booking/unavailable"
+
+# yêu cầu tìm phòng đã bị đặt từ <checkin> đến <checkout> bằng sai HTTP method
+* khởi tạo request
+* với query params
+  |name    |value     |
+  |--------|----------|
+  |checkin |<checkin> |
+  |checkout|<checkout>|
+* gửi request "POST" đến "${:baseUrl}/api/booking/unavailable"
