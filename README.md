@@ -5,8 +5,7 @@ Kiểm thử tự động các API đặt phòng của [automationintesting.onli
 **Xem kết quả:**
 
 - [Gauge report](https://tranverse.github.io/hotel-booking-automation/test-report/html-report/index.html)
-- [Kết quả kiểm thử chi tiết](https://docs.google.com/spreadsheets/d/1DIxhXns1Wu4Lz376dxCnRF4T2tYvd_2a/edit?gid=2104428430#gid=2104428430)
-
+- [Kết quả kiểm thử chi tiết](https://docs.google.com/spreadsheets/d/1c84LCpoXKy366QDvNUc50C0zJ4nHEHWS/edit?gid=233760233#gid=233760233)
 ## 1. Phạm vi kiểm thử
 
 Bộ test có 47 scenario, gồm 6 API và một quy trình đặt phòng.
