@@ -62,4 +62,4 @@ $env:ADMIN_PASSWORD="<mật khẩu>"
 | Chạy các scenario chính | `gauge run --tags "smoke" specs` |
 | Chạy lại scenario bị failed | `gauge run --failed` |
 
-**Bước 3.** Xem report tại `reports/html-report/index.html`.
+**Bước 3.** **Xem kết quả:** [Gauge report](https://tranverse.github.io/hotel-booking-automation/test-report/html-report/index.html).
