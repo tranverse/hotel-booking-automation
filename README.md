@@ -34,7 +34,7 @@ gauge install html-report
 **Bước 3.** Tải mã nguồn:
 
 ```
-git clone https://github.com/tranhonguyen/hotel-booking-automation.git
+git clone https://github.com/tranverse/hotel-booking-automation.git
 cd hotel-booking-automation
 ```
 
